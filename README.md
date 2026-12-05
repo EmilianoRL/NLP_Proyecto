@@ -64,7 +64,9 @@ Todos los modelos se entrenaron y midieron en la misma GPU (Tesla T4), el tiempo
 | Configuración elegida (por val) | A2 | B2 | C1 | config2 |
 | Épocas entrenadas (mejor época) | 25 (25) | 14 (11) | 20 (17) | 4 (3) |
 
-*Nota La pérdida y la perplejidad de D se miden por subpalabra (tokenizador de Marian) mientras que las de A, B y C son por palabra. No son comparables entre sí.
+\* La pérdida y la perplejidad de D se miden por subpalabra (tokenizador de Marian), mientras que las de A, B y C son por palabra. No son comparables entre sí.
+
+El tiempo por época de D lo reporta el `Trainer` de Hugging Face e incluye la evaluación en validación de cada época; el de A, B y C solo incluye el entrenamiento.
 
 Referencia adicional: D sin fine-tuning (modelo preentrenado sin entrenar) obtiene BLEU 55.57 global, 55.54 en medias y 56.90 en largas.
 
