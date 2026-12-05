@@ -22,11 +22,11 @@ Partición determinista 80/10/10 con `random.Random(23)`.
 
 | Partición | Muestras |
 |-----------|----------|
-| Train | _TODO_ |
-| Validation | _TODO_ |
-| Test | _TODO_ |
+| Train | 29,130 |
+| Validation | 3,641 |
+| Test | 3,642 |
 
-**SHA-256 Test Audit ID:** `TODO`
+**SHA-256 Test Audit ID:** `dbac04ac5648`
 
 ## Reproducción
 
