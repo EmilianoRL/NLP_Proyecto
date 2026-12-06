@@ -113,6 +113,12 @@ Comunes: A usa lr 1e-3, 25 épocas máx., paciencia 3 y recorte de gradiente 1.0
 - **Referencias en español de España.** Una variante legítima del modelo (por ejemplo "centavos" en lugar de "céntimos") se penaliza en BLEU.
 - **Decodificación greedy** en los cuatro modelos, sin beam search.
 
+## Checkpoints y resultados en Google Drive
+
+Los checkpoints entrenados, las particiones, los resultados y las figuras están en la carpeta compartida [Proyecto_NLP_NMT](https://drive.google.com/drive/folders/1HgxifzBVoT7OmwUR2LRmFLDhRRBuuOow?usp=sharing). Los checkpoints pesan demasiado para GitHub, por eso no están en el repositorio.
+
+Para que los notebooks los encuentren sin volver a entrenar, agregar la carpeta a *Mi unidad* (clic derecho → *Organizar* → *Agregar acceso directo*). Así queda en `MyDrive/Proyecto_NLP_NMT/`, que es la ruta que usan los notebooks.
+
 ## Reproducción
 
 ### En Google Colab (recomendado)
